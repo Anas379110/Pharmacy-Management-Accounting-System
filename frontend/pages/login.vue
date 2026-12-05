@@ -2,19 +2,19 @@
   <div class="login-page">
     <div class="login-card">
       <h1>{{ $t("app.name") }}</h1>
-      <p class="sub">{{ $t("auth.signInSubtitle") }}</p>
-      <div v-if="error" class="flash err">{{ $t("auth.error") }}</div>
+      <p class="sub">{{ $t("login.subtitle") }}</p>
+      <div v-if="error" class="flash err">{{ $t("login.failed") }}</div>
       <form class="stack" @submit.prevent="submit">
         <div class="field">
-          <label for="username">{{ $t("auth.username") }}</label>
+          <label for="username">{{ $t("login.username") }}</label>
           <input id="username" v-model="username" required autocomplete="username" />
         </div>
         <div class="field">
-          <label for="password">{{ $t("auth.password") }}</label>
+          <label for="password">{{ $t("login.password") }}</label>
           <input id="password" v-model="password" type="password" required autocomplete="current-password" />
         </div>
         <button class="btn block" type="submit" :disabled="loading">
-          {{ loading ? $t("auth.loading") : $t("auth.submit") }}
+          {{ loading ? $t("login.working") : $t("login.submit") }}
         </button>
         <button class="btn ghost block" type="button" @click="toggleLocale">{{ otherLocaleLabel }}</button>
       </form>
