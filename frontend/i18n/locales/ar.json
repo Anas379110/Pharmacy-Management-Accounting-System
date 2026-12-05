@@ -1,0 +1,42 @@
+{
+  "app": { "name": "إدارة الصيدلية", "tagline": "مبيعات ومشتريات ومخزون ومحاسبة" },
+  "nav": { "dashboard": "لوحة التحكم", "products": "الأدوية", "inventory": "المخزون", "sales": "المبيعات", "purchases": "المشتريات", "accounts": "الحسابات", "reports": "التقارير", "logout": "تسجيل الخروج" },
+  "common": { "save": "حفظ", "saving": "جارٍ الحفظ...", "error": "حدث خطأ ما", "loading": "جارٍ التحميل...", "empty": "لا سجلات بعد", "actions": "إجراءات", "total": "الإجمالي", "paid": "المدفوع", "outstanding": "المتبقي", "status": "الحالة", "date": "التاريخ", "name": "الاسم", "phone": "الهاتف", "cancel": "إلغاء", "post": "ترحيل", "close": "إغلاق", "add": "إضافة", "amount": "المبلغ", "method": "الطريقة", "cash": "نقد", "card": "بطاقة", "transfer": "تحويل", "draft": "مسودة", "posted": "مرحّلة", "cancelled": "ملغاة", "walkin": "زبون مباشر" },
+  "login": { "title": "تسجيل الدخول", "subtitle": "للموظفين فقط", "username": "اسم المستخدم", "password": "كلمة المرور", "submit": "دخول", "working": "جارٍ تسجيل الدخول...", "failed": "فشل تسجيل الدخول. تحقق من البيانات." },
+  "dashboard": {
+    "title": "لوحة التحكم", "products": "الأدوية", "suppliers": "الموردون", "customers": "العملاء",
+    "sales_today": "مبيعات اليوم", "sales_today_total": "إيرادات اليوم", "low_stock": "أدوية تحت الحد الأدنى",
+    "near_expiry": "دفعات قريبة الانتهاء (90 يوماً)", "expired": "دفعات منتهية الصلاحية",
+    "sales_outstanding": "مستحقات على العملاء", "purchases_outstanding": "مستحقات للموردين"
+  },
+  "products": {
+    "title": "الأدوية", "add": "إضافة دواء", "name": "اسم الدواء", "barcode": "الباركود", "unit": "الوحدة",
+    "sale_price": "سعر البيع", "purchase_price": "سعر الشراء", "min_stock": "الحد الأدنى", "stock": "المخزون",
+    "search": "بحث بالاسم أو الباركود", "empty": "لا أدوية بعد", "low": "منخفض"
+  },
+  "inventory": {
+    "title": "دفعات المخزون", "product": "الدواء", "batch": "رقم الدفعة", "expiry": "تاريخ الانتهاء",
+    "quantity": "الكمية المتاحة", "received": "تاريخ الاستلام", "expired": "منتهية الصلاحية", "near": "قريبة الانتهاء (90 يوماً)",
+    "all": "كل الدفعات", "empty": "لا دفعات بعد", "state_expired": "منتهية", "state_ok": "صالحة"
+  },
+  "sales": {
+    "title": "فواتير المبيعات", "new": "فاتورة جديدة", "customer": "العميل", "scan": "امسح الباركود أو اكتبه ثم Enter",
+    "add_item": "إضافة بند", "qty": "الكمية", "price": "السعر", "line_total": "إجمالي البند",
+    "create": "إنشاء الفاتورة", "items": "البنود", "payment": "تسجيل دفعة", "invoices": "الفواتير",
+    "empty": "لا فواتير بعد", "not_found": "لا يوجد دواء بهذا الباركود", "remove": "حذف"
+  },
+  "purchases": {
+    "title": "فواتير المشتريات", "new": "فاتورة شراء جديدة", "supplier": "المورد", "batch": "رقم الدفعة",
+    "expiry": "تاريخ الانتهاء", "qty": "الكمية", "cost": "سعر الوحدة", "add_item": "إضافة بند", "create": "إنشاء الفاتورة",
+    "payment": "دفع للمورد", "invoices": "الفواتير", "empty": "لا فواتير شراء بعد", "product": "الدواء", "remove": "حذف"
+  },
+  "accounts": {
+    "title": "الحسابات", "customers": "العملاء", "suppliers": "الموردون", "add_customer": "إضافة عميل",
+    "add_supplier": "إضافة مورد", "company": "الشركة", "balance": "الرصيد المستحق", "empty": "لا سجلات بعد"
+  },
+  "reports": {
+    "title": "التقارير", "cash": "تسوية الصندوق اليومية", "received": "المقبوضات", "paid_out": "المدفوعات",
+    "net": "صافي اليوم", "pick_date": "التاريخ", "inventory_csv": "CSV المخزون", "sales_csv": "CSV المبيعات",
+    "balances": "الأرصدة", "owed_by_customers": "مستحقات على العملاء", "owed_to_suppliers": "مستحقات للموردين"
+  }
+}

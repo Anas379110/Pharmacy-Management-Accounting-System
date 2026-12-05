@@ -1,0 +1,42 @@
+{
+  "app": { "name": "Pharmacy Management", "tagline": "Sales, purchases, inventory and accounting" },
+  "nav": { "dashboard": "Dashboard", "products": "Products", "inventory": "Inventory", "sales": "Sales", "purchases": "Purchases", "accounts": "Accounts", "reports": "Reports", "logout": "Log out" },
+  "common": { "save": "Save", "saving": "Saving...", "error": "Something went wrong", "loading": "Loading...", "empty": "No records yet", "actions": "Actions", "total": "Total", "paid": "Paid", "outstanding": "Outstanding", "status": "Status", "date": "Date", "name": "Name", "phone": "Phone", "cancel": "Cancel", "post": "Post", "close": "Close", "add": "Add", "amount": "Amount", "method": "Method", "cash": "Cash", "card": "Card", "transfer": "Transfer", "draft": "Draft", "posted": "Posted", "cancelled": "Cancelled", "walkin": "Walk-in" },
+  "login": { "title": "Sign in", "subtitle": "Staff access only", "username": "Username", "password": "Password", "submit": "Sign in", "working": "Signing in...", "failed": "Sign-in failed. Check your credentials." },
+  "dashboard": {
+    "title": "Dashboard", "products": "Products", "suppliers": "Suppliers", "customers": "Customers",
+    "sales_today": "Sales today", "sales_today_total": "Revenue today", "low_stock": "Low stock products",
+    "near_expiry": "Batches near expiry (90d)", "expired": "Expired batches",
+    "sales_outstanding": "Owed by customers", "purchases_outstanding": "Owed to suppliers"
+  },
+  "products": {
+    "title": "Products", "add": "Add product", "name": "Product name", "barcode": "Barcode", "unit": "Unit",
+    "sale_price": "Sale price", "purchase_price": "Purchase price", "min_stock": "Min stock", "stock": "Stock",
+    "search": "Search by name or barcode", "empty": "No products yet", "low": "low"
+  },
+  "inventory": {
+    "title": "Inventory batches", "product": "Product", "batch": "Batch no.", "expiry": "Expiry date",
+    "quantity": "Qty on hand", "received": "Received", "expired": "Expired", "near": "Near expiry (90 days)",
+    "all": "All batches", "empty": "No batches yet", "state_expired": "expired", "state_ok": "ok"
+  },
+  "sales": {
+    "title": "Sales invoices", "new": "New invoice", "customer": "Customer", "scan": "Scan or type barcode then Enter",
+    "add_item": "Add item", "qty": "Qty", "price": "Price", "line_total": "Line total",
+    "create": "Create invoice", "items": "Items", "payment": "Record payment", "invoices": "Invoices",
+    "empty": "No invoices yet", "not_found": "Product not found for this barcode", "remove": "Remove"
+  },
+  "purchases": {
+    "title": "Purchase invoices", "new": "New purchase invoice", "supplier": "Supplier", "batch": "Batch no.",
+    "expiry": "Expiry date", "qty": "Qty", "cost": "Unit cost", "add_item": "Add item", "create": "Create invoice",
+    "payment": "Pay supplier", "invoices": "Invoices", "empty": "No purchase invoices yet", "product": "Product", "remove": "Remove"
+  },
+  "accounts": {
+    "title": "Accounts", "customers": "Customers", "suppliers": "Suppliers", "add_customer": "Add customer",
+    "add_supplier": "Add supplier", "company": "Company", "balance": "Outstanding balance", "empty": "No records yet"
+  },
+  "reports": {
+    "title": "Reports", "cash": "Daily cash reconciliation", "received": "Received", "paid_out": "Paid out",
+    "net": "Net for the day", "pick_date": "Date", "inventory_csv": "Inventory CSV", "sales_csv": "Sales CSV",
+    "balances": "Balances", "owed_by_customers": "Owed by customers", "owed_to_suppliers": "Owed to suppliers"
+  }
+}
