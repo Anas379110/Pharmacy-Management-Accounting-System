@@ -12,7 +12,7 @@ daily cash reconciliation, and financial and inventory reports.
 | Backend API (Django REST) | Implemented, 31 tests passing |
 | Admin UI (Nuxt 3, ar/en) | Implemented, production build passes |
 | Docker (compose + CI docker smoke) | Implemented |
-| Hosting | Deployment in progress — links added once verified live |
+| Hosting | API on Render (Docker, free): https://pharmacy-api-0ray.onrender.com — UI on Vercel: https://pharmacy-management-accounting-syst.vercel.app |
 
 ## Stack
 
